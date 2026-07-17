@@ -1,0 +1,1391 @@
+{
+  "admin": {
+    "email": "admin@aceblue.fr",
+    "passwordHash": "$2a$10$sRkkvU9aEurHfwbbrx5GTuKsEcwLCeVWigqg07O0z82vAQJOIOq2O"
+  },
+  "settings": {
+    "siteName": "ACE BLUE",
+    "siteSubtitle": "ROLEPLAY",
+    "heroTag": "SERVEUR FIVEM — ROLEPLAY",
+    "heroTitlePrefix": "ACEBLUE",
+    "heroTitleHighlight": "OFFICIEL",
+    "heroSubtitle": "Le serveur RP premium — Site Officiel",
+    "discordUrl": "https://discord.gg/fdmYUEfvCp",
+    "serverUrl": "fivem://connect/"
+  },
+  "categories": [
+    {
+      "id": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "slug": "lexique-rp",
+      "label": "Lexique Rp",
+      "icon": "book",
+      "order": 0
+    },
+    {
+      "id": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "slug": "police",
+      "label": "Police",
+      "icon": "shield",
+      "order": 1
+    },
+    {
+      "id": "602664ab-8911-44fb-a283-3bfc9f1f96d7",
+      "slug": "gouvernement",
+      "label": "Gouvernement",
+      "icon": "landmark",
+      "order": 2
+    },
+    {
+      "id": "ef3c1ba2-d00f-4c6a-980f-ac3905fa7df6",
+      "slug": "ems",
+      "label": "EMS",
+      "icon": "heart",
+      "order": 3
+    },
+    {
+      "id": "79d3beab-c7e8-4518-9ce5-98a5d085d03a",
+      "slug": "illegal",
+      "label": "ILLEGAL",
+      "icon": "mask",
+      "order": 4
+    }
+  ],
+  "rules": [
+    {
+      "id": "a8bd87f1-d886-42f5-b235-e76c776ada64",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 1 — Respect entre joueurs",
+      "content": "Vous devez vous respecter entre joueurs. C'est pourquoi les insultes, et en particulier celles à caractère familial, sont strictement interdites.\n\nSanction : 10 minutes de jail / insulte.",
+      "order": 0
+    },
+    {
+      "id": "f65a679f-1fff-4a35-94bd-743c72c24386",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 2 — Metagaming",
+      "content": "Il est interdit d'utiliser une information obtenue hors RP (Discord, stream, chat OOC) pour agir en RP.\n\nSanction : avertissement puis 40 minutes de prison en cas de récidive.",
+      "order": 1
+    },
+    {
+      "id": "406e1d5f-9751-47cd-90ae-da2dc9c84fa6",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 3 — Powergaming",
+      "content": "Il est interdit de forcer une action sur un autre joueur sans lui laisser la possibilité de réagir en RP (ex : \"/me\" qui impose un résultat).\n\nSanction : 15 minutes de jail.",
+      "order": 2
+    },
+    {
+      "id": "a4c8241e-cde4-4853-b62c-53cffb8e36ee",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 4 — RDM (Random Death Match)",
+      "content": "Il est interdit de tuer ou d'agresser un joueur sans justification RP cohérente. (autorisation pour otage !)\n\nSanction : 20 minutes de prison + retrait des gains éventuels.",
+      "order": 3
+    },
+    {
+      "id": "58219947-356f-4fe4-a2a3-976715918d65",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 5 — Combat Log",
+      "content": "Il est interdit de se déconnecter volontairement pour échapper à une situation RP en cours (course-poursuite, prise d'otage, etc.).\n\nSanction : 3 jours de ban.",
+      "order": 4
+    },
+    {
+      "id": "b2d3b20d-2d11-499d-b860-24286f68cc06",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 6 — Multi-compte",
+      "content": "La possession ou l'utilisation de plusieurs comptes sur le serveur est interdite, sauf autorisation explicite du staff.\n\nSanction : bannissement des comptes concernés.",
+      "order": 5
+    },
+    {
+      "id": "8482b743-189e-49cc-ac8b-6f987a8211ae",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 7 — Triche et exploitation de bugs",
+      "content": "L'utilisation de logiciels tiers, de menus de triche ou l'exploitation volontaire d'un bug du serveur sont strictement interdites.\n\nSanction : bannissement définitif.",
+      "order": 6
+    },
+    {
+      "id": "8dabbd80-db6d-4144-b6d9-1cafb6f86b50",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 8 — Vente ou achat réel (RL Trade)",
+      "content": "Il est interdit de vendre ou d'acheter de la monnaie, des objets ou des comptes du serveur contre de l'argent réel.\n\nSanction : bannissement définitif.",
+      "order": 7
+    },
+    {
+      "id": "0dd2db60-d878-459f-8fb8-b1945e42565d",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 9 — Propos discriminatoires",
+      "content": "Tout propos raciste, homophobe, sexiste ou discriminatoire, en RP comme hors RP, est strictement interdit.\n\nSanction : bannissement temporaire ou définitif selon la gravité.",
+      "order": 8
+    },
+    {
+      "id": "04515f05-3966-44bd-9957-2b0add8ad54d",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 10 — Usurpation d'identité",
+      "content": "Il est interdit de se faire passer pour un membre du staff ou pour un autre joueur dans le but de tromper.\n\nSanction : 30 minutes de prison + avertissement officiel.",
+      "order": 9
+    },
+    {
+      "id": "82040987-7d22-4441-a9ec-4616df11233d",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 11 — Spam et flood",
+      "content": "Le spam de messages, de touches ou de sons dans le chat ou en jeu est interdit.\n\nSanction : mute temporaire.",
+      "order": 10
+    },
+    {
+      "id": "211a7193-96f5-4217-94d6-534df81afba8",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 12 — Publicité",
+      "content": "Toute forme de publicité pour un autre serveur, Discord ou réseau social non autorisé est interdite.\n\nSanction : bannissement immédiat.",
+      "order": 11
+    },
+    {
+      "id": "0843b648-4005-4d99-89dd-94b2ccaf6208",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 13 — Respect du staff",
+      "content": "Les décisions de l'équipe de modération doivent être respectées. Tout désaccord doit être signalé via un ticket, sans contestation publique.\n\nSanction : 1 jour de bannissement.",
+      "order": 12
+    },
+    {
+      "id": "2e2ec0eb-f4d2-495c-97c2-eb5c7b1517ac",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 14 — Cop-Baiting",
+      "content": "Il est interdit de provoquer délibérément les forces de l'ordre sans intention RP réelle, dans le seul but de créer une intervention.\n\nSanction : avertissement puis 10 minutes de prison.",
+      "order": 13
+    },
+    {
+      "id": "6de35ed7-2ee2-4206-a6a2-e671af5b52ff",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 15 — Force-RP",
+      "content": "Si lors d'une scène vous décidez d'obliger un ou plusieurs joueurs à aller dans votre sens, il s'agit de Force RP. Personne ne doit obliger quelqu'un d'autre à faire quelque chose dont il n'a pas envie. C'est le fait de tuer un autre joueur sans raison.\n\nsanction : 30minute de jail",
+      "order": 14
+    },
+    {
+      "id": "c3b9902c-56d3-4cd8-9ffd-5772401ee60d",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 16 — Clash sans contexte RP",
+      "content": "Tout affrontement entre groupes ou gangs doit être justifié par un contexte RP clair, validé si nécessaire par le staff.\n\nSanction : annulation de l'action + 35 minutes de prison pour les membres des groupes.",
+      "order": 15
+    },
+    {
+      "id": "234b0eaa-8634-4240-b4bb-b9a0a65f7455",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 17 — New Life Rule (NLR)",
+      "content": "Après un décès RP, le personnage perd la mémoire des événements ayant conduit à sa mort et ne peut pas revenir sur les lieux pour se venger.\n\nSanction : 40 minutes de prison.",
+      "order": 16
+    },
+    {
+      "id": "719ce851-c7a6-4a0b-abc3-8df0e815415e",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 18 — Prise d'otage",
+      "content": "Une prise d'otage doit avoir une limite de temps raisonnable et ne peut pas servir à bloquer un joueur indéfiniment sans interaction RP. Autorisé de bloquer seulement pendant 1heure un joueur Otage, Mais si c'est un otage de mort rp alors aucun delai n'est mis en place !\n\n\nSanction : avertissement puis 15 minutes de prison.",
+      "order": 17
+    },
+    {
+      "id": "d5f6bd88-98ef-43b9-8cfd-4b064344c947",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 19 — Farming et AFK abusif",
+      "content": "Rester volontairement inactif (AFK) pour générer un salaire ou des ressources sans jouer est interdit.\n\nSanction : avertissement puis exclusion temporaire.",
+      "order": 18
+    },
+    {
+      "id": "756d8ef4-94e0-4e3e-8670-a59bf241e3b5",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 20 — Partage d'informations personnelles (Doxxing)",
+      "content": "Il est strictement interdit de divulguer des informations personnelles d'un autre joueur sans son consentement.\n\nSanction : bannissement définitif + signalement aux autorités compétentes si nécessaire.",
+      "order": 19
+    },
+    {
+      "id": "47f9a29c-7354-496d-8de7-1114b1bc3ca4",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 21 — Sons et jumpscares (Screamer)",
+      "content": "L'utilisation de sons violents, de jumpscares ou de contenus choquants via le chat vocal ou les médias est interdite.\n\nSanction : bannissement temporaire.",
+      "order": 20
+    },
+    {
+      "id": "f1440206-2813-41fd-a0dd-8955ccccbfb6",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 22 — Scam hors RP",
+      "content": "Toute arnaque réalisée hors contexte RP (fausse vente, faux échange) dans le but de tromper un joueur est interdite. (Les arnaques RP sont autorisées ! system d'echange deja mis en place en jeu !)\n\nSanction : bannissement temporaire à définitif selon la gravité.",
+      "order": 21
+    },
+    {
+      "id": "cdabe049-e39f-40db-b373-f8f8abb62c14",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 23 — Non-respect du Job RP",
+      "content": "Les métiers RP (policier, médecin, mécanicien, etc.) doivent être exercés avec sérieux et conformément aux règles propres à chaque profession.\n\nSanction : retrait temporaire du job + Jail de 20 minutes.",
+      "order": 22
+    },
+    {
+      "id": "c147d0bd-9717-482b-90fe-6bbdc0636a3a",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 24 — Contestation publique des sanctions",
+      "content": "Toute sanction doit être contestée uniquement via un ticket auprès du staff, et non publiquement sur les canaux du serveur.\n\nSanction : mute temporaire en cas de non-respect.",
+      "order": 23
+    },
+    {
+      "id": "d1f2b3a2-5230-429c-bb56-0d750f7f476b",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 25 — Comportement toxique général",
+      "content": "Tout comportement nuisant à l'ambiance générale du serveur (provocation gratuite, harcèlement, dénigrement) est interdit, même sans insulte directe.\n\nSanction : avertissement puis exclusion temporaire selon la récidive.",
+      "order": 24
+    },
+    {
+      "id": "99afaabd-95a9-4651-9881-75cf0881b7dd",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 26 — Freekill",
+      "content": "Il est strictement interdit de tuer une personne sans raison RP.",
+      "order": 25
+    },
+    {
+      "id": "c9162dbb-fef6-4a48-a1bd-bd7328df48fa",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 27 - Mass RP",
+      "content": "Chaque zone doit être considérée comme si elle était entièrement remplie de PNJ ou de joueurs, même si ce n'est pas le cas visuellement. Il est donc interdit d'entrer en force, d'attaquer ou de raider ces zones comme si elles étaient vides. Par exemple, un centre de police doit être traité comme s'il contenait des centaines de policiers : un raid ou une intrusion hostile y est donc impossible.\nZones concernées par le Mass RP :\n\n- La ville (centre-ville et zones publiques très fréquentées)\n- Les garages/mécaniciens (zones de travail considérées comme actives en permanence)\n- Les centres de police (toujours considérés comme pleinement opérationnels et défendus)\n- Les quartiers illégaux (toujours considérés comme occupés par leurs habitants/groupes)\n\nSanction : annulation immédiate de l'action + 20 minutes de prison pour les instigateurs.",
+      "order": 26
+    },
+    {
+      "id": "61a97083-0cee-40ef-be4e-ca17c9b4377b",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 28 — No fear",
+      "content": "Vous devez avoir peur des armes. Lorsque vous êtes braqué, vous devez réagir avec de la peur, conformément au RP. Même si vous possédez une arme, si vous êtes en infériorité numérique face à un groupe armé, vous devez tout de même montrer de la peur et agir en conséquence.\nÉquivalence policiers / civils :\n\n- Un policier non armé équivaut à un civil (coefficient 1).\n- Un policier armé équivaut à deux personnes Armé (coefficient 2).\n- Pour braquer un policier, il faut donc être minimum 3 personnes.\n\nRègle de soumission :\n\n- Si vous êtes le dernier à sortir votre arme (c'est-à-dire que l'adversaire vous braque avant que vous ayez pu dégainer), vous devez vous soumettre.\n- Exception : si votre groupe est supérieur en nombre à celui qui vous braque, avec un coefficient de 1.3 (par exemple 4 contre 3), vous n'êtes pas obligé de vous soumettre, le soutien de vos coéquipiers vous permettant de réagir malgré la situation. Dans le seul moment ou ils sont en train de vous braquer ( Temps de minimum 5 seconde)\n\nSanction : No fear — avertissement puis clear inventaire suivis de 30 minutes de prison en cas de non-respect de la peur ou de la règle de soumission.",
+      "order": 27
+    },
+    {
+      "id": "c571c2ab-853c-4581-99e7-cf9782f6f7b6",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 29 — Offroad",
+      "content": "Ce terme désigne le fait de rouler sur des montagnes ou en dehors de la route avec un véhicule non adapté.",
+      "order": 28
+    },
+    {
+      "id": "7d313134-8245-48d0-8231-bf038dc8a916",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 30 — fear organisation",
+      "content": "Tous les membres d’un gang doivent respecter le Fear Organisation, en montrant une peur réaliste face aux menaces.",
+      "order": 29
+    },
+    {
+      "id": "5c130b81-8da5-40aa-906c-fc3edc221b83",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 31 — fear RP",
+      "content": "Chaque personnage tient à sa vie. Il a peur de finir en prison et de voir sa vie ruinée (donc potentiellement peur de la police et de son action), peur de mourir, peur des personnes qui le menacent avec une arme à feu, etc.",
+      "order": 30
+    },
+    {
+      "id": "2df2ed7a-c36f-4321-9db1-f7a6dc1f8bb0",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 32 — pain RP",
+      "content": "Le fait de jouer la douleur de son personnage",
+      "order": 31
+    },
+    {
+      "id": "549b3cc6-ef20-4dcc-ad4b-e3e748bfc1f5",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 33 — Refus de scène",
+      "content": "Le fait de refuser de jouer une scène, vous êtes dans l’obligation de jouer vos scènes jusqu’au bout peu importe ce qui se passe, comment cela se déroule et ça dans l’intégralité",
+      "order": 32
+    },
+    {
+      "id": "e876c68a-9b70-4f03-b1cf-31c268a761f4",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 34 —  Fear Police",
+      "content": "Un criminel doit se faire discret aux yeux de la police, et doit comprendre que toute action malsaine envers un agent des forces de l’ordre entraînera fatalement des retombées énormes sur lui-même et sur son groupe.",
+      "order": 33
+    },
+    {
+      "id": "8b890ef8-83bf-4468-97fc-6d61af9d4d15",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 35 —  Gang Bait",
+      "content": "C'est le fait de provoquer un gang autre en passant dans sa zone de quartier à plusieurs reprises, à bien différencier entre le Drive-By qui doit être fait avec une raison valable.",
+      "order": 34
+    },
+    {
+      "id": "925986ba-c382-4ae8-a494-ac219b9d1cb1",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 36 — Chicken Run",
+      "content": "Courir dans tous les sens pour ne pas se prendre les balles ou pour ne pas se prendre des coups et en profiter pour en donner à son opposant",
+      "order": 35
+    },
+    {
+      "id": "f419956b-681b-4b43-8c7b-f6002bc2e004",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 37 — Win RP",
+      "content": "C’est le fait de ne pas laisser à votre adversaire une chance de gagner et de refuser la défaite",
+      "order": 36
+    },
+    {
+      "id": "9ba48313-9968-41e6-a7a3-be173f16200b",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 38 — Bunny Hop",
+      "content": "Ce terme désigne le fait de sauter en courant pour aller plus vite, c’est interdit",
+      "order": 37
+    },
+    {
+      "id": "910f39f3-0f3c-4525-b9f7-d8a7ca5a3ad7",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 39 —  Insinuation HRP",
+      "content": "Le fait de faire des insinuations HRP en RP, si vous avez quelque chose à dire à une personne concernant son comportement, sa manière de jouer, ou elle même faites le en HRP\nexemple : Le joueur est habillé en Jaune mais il n'est pas forcément Vagos !",
+      "order": 38
+    },
+    {
+      "id": "2ece18ba-0b03-4045-b1c1-15ff65787c8d",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 39 —  HRP Vocal",
+      "content": "Le fait de parler hors RP en jeu ou d’utiliser des termes incohérents/illogiques",
+      "order": 39
+    },
+    {
+      "id": "63729255-cf8d-48e9-aa6a-b2d7e0ea2c2a",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 40 — Cohérence RP",
+      "content": "Le fait que votre personnage doit être le plus cohérent possible avec ses origines, son background",
+      "order": 40
+    },
+    {
+      "id": "0d582ee6-7460-4ace-bc77-8ac5272d05aa",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 41 — Hide Bush",
+      "content": "Le fait de se cacher dans des buissons durant un GF, qui est au passage une action strictement interdite",
+      "order": 41
+    },
+    {
+      "id": "6b2f6bf6-71a9-4573-8ba5-82eba3fc239f",
+      "categoryId": "79ea2634-9379-4723-8c13-cff375c241fe",
+      "title": "Article 42 — Raccourcie RP",
+      "content": "Il est interdit d'accuser un citoyen habillé en jaune de faire partie du gang des Vagos. En d'autres termes, ne faites pas de raccourcis rapides puisqu'il faut toujours prendre en compte la diversité des possibilités",
+      "order": 42
+    },
+    {
+      "id": "8b889f52-ab0f-4c39-b056-28e84a7afb73",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P1 — Hiérarchie et respect des grades",
+      "content": "Chaque policier doit respecter la hiérarchie de son service. Les ordres d'un supérieur doivent être suivis, sauf s'ils sont manifestement illégaux ou contraires au règlement du serveur.\n\nSanction : avertissement interne puis rétrogradation en cas de récidive. Si defcon inferieur a 3 alors autorisation d'abattre si comportement non aproprié ! = Mort RP ticket staff",
+      "order": 0
+    },
+    {
+      "id": "e7df311f-ed91-43f2-a195-56c438afcfc4",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P2 — Usage de la force",
+      "content": "L'usage de la force doit être progressif et proportionné à la menace : sommation verbale, interpellation, neutralisation non létale, puis arme à feu en dernier recours si la vie d'un agent ou d'un civil est en danger.\n\nSanction : 20 minutes de prison + rapport disciplinaire en cas d'usage disproportionné.",
+      "order": 1
+    },
+    {
+      "id": "1af8a55d-0640-4716-9af4-400594f4490a",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P3 — Interdiction du Bait RP",
+      "content": "Il est interdit pour un policier de provoquer délibérément un civil pour créer une intervention ou justifier un usage de la force.\n\nSanction : avertissement puis 15 minutes de prison.",
+      "order": 2
+    },
+    {
+      "id": "d37a9ffc-04d1-4ff1-ab41-3bee9282bb68",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P4 — Fail RP policier",
+      "content": "Un policier doit toujours agir de façon réaliste et cohérente (ex : ne pas ignorer une menace armée, ne pas foncer seul sur un groupe armé sans renfort).\n\nSanction : avertissement puis 10 minutes de prison.",
+      "order": 3
+    },
+    {
+      "id": "566c1908-c8ac-4c05-bb66-d7e8fc5fdb37",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P5 — Respect du Mass RP et de la procédure",
+      "content": "Un policier ne peut pas tenter de raid ou d'assaut sur une zone Mass RP (quartiers illégaux, etc.) sans effectif suffisant (Min : 10) et sans validation hiérarchique (Staff).\n\nSanction : 20 minutes de prison pour les instigateurs.",
+      "order": 4
+    },
+    {
+      "id": "af46b61f-9c2f-45ed-9d6b-fb0d6177a52a",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P6 — Détention et Garde à vue",
+      "content": "Toute arrestation doit respecter une durée de garde à vue raisonnable et un RP de lecture des droits. Un policier ne peut pas garder un civil en cellule indéfiniment sans justification.\n\nSanction : libération immédiate + avertissement.",
+      "order": 5
+    },
+    {
+      "id": "b73f802e-3800-47d6-8e52-42542a474be3",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P7 — Fouille et confiscation",
+      "content": "Un policier ne peut fouiller un véhicule ou un civil que dans un cadre RP justifié (flagrant délit, mandat, comportement suspect clairement établi).\n\nSanction : annulation de la fouille + 10 minutes de prison.",
+      "order": 6
+    },
+    {
+      "id": "3cc07f4d-3d17-4f2b-b5bb-f73606133a77",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P8 — Course-poursuite",
+      "content": "Une course-poursuite doit rester réaliste, Obligation des girophares. Les pits leger sont autorisé apres 10minute de course poursuite. Les barrages sont autorisées.\n\nSanction : avertissement puis 15 minutes de prison en cas de poursuite abusive.",
+      "order": 7
+    },
+    {
+      "id": "0c740071-9a0e-4470-9e0e-548efdd3caf2",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P9 — Utilisation du véhicule de service",
+      "content": "Le véhicule de police ne doit être utilisé que dans le cadre du service. Toute utilisation personnelle ou pour intimider sans raison RP est interdite.\n\nSanction : retrait temporaire du véhicule.",
+      "order": 8
+    },
+    {
+      "id": "695b70ed-73bb-4874-8ae4-3a3e1243df16",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P10 — Neutralité et impartialité",
+      "content": "Un policier doit traiter tous les civils de façon égale, sans favoritisme envers ses amis ou sa faction, ni acharnement contre un joueur en particulier (Targeting).\n\nSanction : RP (hierarchique) Si abusif : 20 minute de jail.",
+      "order": 9
+    },
+    {
+      "id": "594963e0-f729-4761-9263-a76e5e3224a4",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P11 — Corruption RP",
+      "content": "Il est interdit d'etres un flic pourri sauf si autorisation d'un gérant legal + illegal (ouvrir un ticket)\n\nSanction : bannissement temporaire à définitif selon la gravité.",
+      "order": 10
+    },
+    {
+      "id": "6eb334a1-6dcf-4106-a394-901099676bc1",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P12 — Métagaming et informations radio",
+      "content": "Un policier ne peut pas utiliser des informations obtenues hors RP (Discord, stream d'un civil, chat OOC) pour orienter une intervention.\n\nSanction : 25 minutes de prison.",
+      "order": 11
+    },
+    {
+      "id": "64590546-e8fa-45cd-9ab4-2a72e9998520",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P13 — Respect du ratio en intervention",
+      "content": "Un policier ne doit pas intervenir seul face à un groupe armé en supériorité numérique sans attendre de renfort, sauf urgence vitale immédiate.\n\nSanction : avertissement (Fail RP).",
+      "order": 12
+    },
+    {
+      "id": "e6beb0af-b7e1-4a3b-8712-d588e17a59d0",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P14 — Armes",
+      "content": "Le policier doit etres en tenu attitré a son grade et doit seulement utiliser en services les armes qu'il dispose dans l'armurie.",
+      "order": 13
+    },
+    {
+      "id": "f5008cc0-ed77-41df-acc4-d905bb4f4306",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P15 — Respect de la procédure de tir",
+      "content": "Un policier ne peut pas ouvrir le feu sur un suspect en fuite non armé ou ne représentant pas une menace immédiate.\n\nSi il représente une menace Trois sommations Orales sont obligatoire avant tir.\n\nSanction : freekill : bannissement selon gravité.",
+      "order": 14
+    },
+    {
+      "id": "abdbb8a0-eab6-4380-9e14-c59852c03b24",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P16 — Gestion des prises d'otages",
+      "content": "En cas de prise d'otage, le policier doit privilégier la négociation et n'intervenir en force qu'en dernier recours, en coordination avec sa hiérarchie.\nIl est interdit de tendre des pieges au preneur d'otages.\n\nSanction : avertissement puis 15 minutes de prison en cas d'intervention précipitée.",
+      "order": 15
+    },
+    {
+      "id": "6760f03c-5ec1-448e-b3a5-85f333bc1184",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P17 — Porte de sortie",
+      "content": "lors d'une négotiation d'otage, le policier doit laisser une porte de sortie au preneur d'otage (ex : lui donner un véhicule si il n'en n'a pas).",
+      "order": 16
+    },
+    {
+      "id": "992a4aca-29ac-4626-85b1-c2c0b3cf3de2",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P18 — Otages",
+      "content": "Lors d'une prise d'otage, les preneurs d'otages peuvent vous demander 50000$ par otages civils et jusqu'à 500k$ pour un otages policiers (il doit le confirmer !)",
+      "order": 17
+    },
+    {
+      "id": "e90c63c2-3b16-4012-b3c7-95e48edb69dd",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P19 — Federal",
+      "content": "Pour engager une fédéral vous devez faire un ticket dans le discord OU en parler avec le gouvernement (doit etre accepter par le gouverneur et le procureur) avec des informations précise sur le detenu. Un couvoie est obligatoire et vous pouvez vous faire attaquer lors de ce convois. Bonne chance !",
+      "order": 18
+    },
+    {
+      "id": "38202e53-0d32-4f00-8165-7d50a4e77dd2",
+      "categoryId": "2b419f87-94a4-4354-9845-1286771a4fea",
+      "title": "Article P20 — Force RP",
+      "content": "Il est interdit pour un agent quelconque (lspd bcso...) de forcer une scene rp (course poursuite..) si raison non valable ! Voici quelques raison Possible de course Poursuite/Control : \n- Véhicule cassé\n- Plaque retiré\n- Aperçu un individu armé\n\n\nsanctions : Avertissement puis bannissement de 3 jour si récidive !",
+      "order": 19
+    },
+    {
+      "id": "78e04d58-5a77-4be9-9ea5-2cec92f3c42a",
+      "categoryId": "602664ab-8911-44fb-a283-3bfc9f1f96d7",
+      "title": "Article G1 — Fédéral",
+      "content": "La police peut passer par le gouvernement pour mettre une fédéral RP mais cela doit etre accepter par le gouverneur et le procureur.",
+      "order": 0
+    },
+    {
+      "id": "216a82b4-a314-4c8b-8ece-1727f7677280",
+      "categoryId": "602664ab-8911-44fb-a283-3bfc9f1f96d7",
+      "title": "Article G2 — Le Role",
+      "content": "Le gouvernement n'a pas du tout le même rôle que la police, il ne doit pas intervenir dans des banques ou autre. Il a 4 plans détaillés de son utilisation :\n\n- Taxe (Article G3)\n- Service secret (Article G4)\n- Armement (Article G5)",
+      "order": 1
+    },
+    {
+      "id": "a397b18a-4efc-4d99-97c0-a49cbea2b8b7",
+      "categoryId": "602664ab-8911-44fb-a283-3bfc9f1f96d7",
+      "title": "Article G3 — Les Taxes",
+      "content": "Le gouvernement a le droit de demander une taxe aux entreprises via des rendez-vous ou par Discord.\nIl a aussi le droit de contrôle fiscal et peut donner une amende à une entreprise (les services publics ne sont pas comptés). La taxe doit être fixée en fonction du chiffre d'affaires moyen par semaine, du nombre d'employés et enfin du type (LTD, Job farm...).\nSi une entreprise refuse de payer cette taxe, il a le droit d'utiliser la force et de pouvoir retirer le patron d'une entreprise !",
+      "order": 2
+    },
+    {
+      "id": "97d71179-c0b1-4fc2-807a-95643bbaa633",
+      "categoryId": "602664ab-8911-44fb-a283-3bfc9f1f96d7",
+      "title": "Article G4 — Les Services Secrets",
+      "content": "Les services secrets sont une branche du gouvernement, ils permettent la vérification des services publics et leur régulation. Avec l'autorisation du staff, ils peuvent retirer le patron de n'importe quel service public si raison RP (corruption, absences répétées, etc.). Ce service secret est la seule partie gouvernementale permettant de travailler avec les Organisations (Article G6).\nIl ne comptera que 5 membres maximum ! Mais ils auront accès à énormément de choses et seront désignés par le gouverneur.",
+      "order": 3
+    },
+    {
+      "id": "0244e333-8eab-4545-8f67-39f32bfbb763",
+      "categoryId": "602664ab-8911-44fb-a283-3bfc9f1f96d7",
+      "title": "Article G5 — L'Armement",
+      "content": "Le gouvernement aura toujours le veto sur le DEFCON elle est la seul a décider de comment la police doit s'armé en conséquence.",
+      "order": 4
+    },
+    {
+      "id": "a874a418-9449-4a04-a8b3-62dbeb3f9747",
+      "categoryId": "602664ab-8911-44fb-a283-3bfc9f1f96d7",
+      "title": "Article G6 — Les Organisations",
+      "content": "Dans des cas très exceptionnels, le gouvernement a le droit de travailler avec une organisation dans le but unique de démasquer un patron de la police (LSPD ou BCSO).",
+      "order": 5
+    },
+    {
+      "id": "65b31093-13ba-40e6-95a6-f792b21dd1cb",
+      "categoryId": "602664ab-8911-44fb-a283-3bfc9f1f96d7",
+      "title": "Article G7 — Les Defcons",
+      "content": "Le système DEFCON permet d'adapter le niveau de sécurité et les pouvoirs du gouvernement selon la situation en cours sur le serveur.\nDEFCON 5 — Situation normale\n\nFonctionnement classique de tous les services (Taxe, Service Secret, Jobs, Armement).\nContrôles fiscaux et régulations des services publics au rythme habituel.\nAucune restriction particulière d'accès aux zones gouvernementales.\n\nDEFCON 4 — Vigilance accrue\n\nRenforcement des contrôles fiscaux (fréquence augmentée).\nLe Service Secret peut être mobilisé pour surveiller une entreprise ou une organisation suspecte.\nLes rendez-vous avec les entreprises peuvent être resserrés.\n\nDEFCON 3 — Tension\n\nLe gouvernement peut geler temporairement l'activité d'une entreprise en cas de non-paiement de taxe.\nLe Service Secret est autorisé à intervenir sans validation préalable du staff dans les cas urgents.\nAccès à l'Armement (Article G6) partiellement débloqué pour les membres autorisés.\n\nDEFCON 2 — Crise\n\nRetrait possible d'un patron d'entreprise ou de service public sans délai de préavis (raison RP obligatoire).\nCoordination directe entre gouvernement et Organisations (Article G7) autorisée.\nAccès élargi à l'Armement pour le personnel désigné par le gouverneur.\n\nDEFCON 1 — État d'urgence\n\nTous les pouvoirs exceptionnels sont activés (taxation forcée, usage de la force, retrait immédiat de patrons).\nLe gouverneur peut prendre des décisions unilatérales sans validation du staff, à documenter a posteriori.\nLe Service Secret opère en autonomie totale.",
+      "order": 6
+    },
+    {
+      "id": "139abdb6-4475-4c0d-b90e-9ebef4a2d7fa",
+      "categoryId": "ef3c1ba2-d00f-4c6a-980f-ac3905fa7df6",
+      "title": "Article E1 — Les Prise otages",
+      "content": "Il est interdit de prendre en otage ou de tuer un EMS\n\n\nsanction : Avertissement si PO \n- Ban si FK",
+      "order": 0
+    },
+    {
+      "id": "94c58aa0-b66a-46e6-9a8d-af8d7a9bd250",
+      "categoryId": "ef3c1ba2-d00f-4c6a-980f-ac3905fa7df6",
+      "title": "Article E2 — Le RP EMS",
+      "content": "Un EMS doit se devouer a sa tache de réanimer chaque mort et de soigner chaque blesser, Il est interdit de refusé quelconque demande de reanimation ou de soin a une personne blésser Sauf dans le cas ou un staff vous l'interdit. Il est aussi Interdit de faire de l'illegal en tant que EMS !",
+      "order": 1
+    },
+    {
+      "id": "7b5a6c49-a091-4c74-9d03-51cc61d08e6f",
+      "categoryId": "ef3c1ba2-d00f-4c6a-980f-ac3905fa7df6",
+      "title": "Article E3 — Les Véhicules",
+      "content": "Il est interdit de confié sont véhicule d'entreprise EMS a un individu. Ou l'utiliser HORS SERVICE \n\nsanction : Jail 20 minute",
+      "order": 2
+    }
+  ],
+  "slides": [
+    {
+      "id": "6aaca979-728a-4664-a8e0-119b9ba21526",
+      "order": 0,
+      "title": "Bienvenue sur ACE BLUE Roleplay",
+      "text": "ACE BLUE est un serveur FiveM Roleplay premium francophone, conçu pour une expérience immersive et réaliste. Ici, chaque action a du sens, chaque personnage a une histoire.",
+      "imageUrl": "",
+      "elements": [
+        {
+          "id": "e78ad8b1-5123-4011-907c-604178b0927c",
+          "type": "title",
+          "x": 6,
+          "y": 10,
+          "width": 55
+        },
+        {
+          "id": "44daa733-8b26-405d-a97f-719e566c209d",
+          "type": "text",
+          "x": 6,
+          "y": 32,
+          "width": 55
+        }
+      ]
+    },
+    {
+      "id": "e25c0ea9-a201-4f82-b852-a277296e45cc",
+      "order": 1,
+      "title": "Une économie réaliste et dynamique",
+      "text": "Travaillez légalement ou choisissez la voie criminelle. Entreprises, trafics, immobilier, bourse locale — construisez votre empire à votre façon dans un monde économique persistant.",
+      "imageUrl": "",
+      "elements": [
+        {
+          "id": "1e8478ed-33f7-4728-86db-e82daed03f03",
+          "type": "title",
+          "x": 6,
+          "y": 10,
+          "width": 55
+        },
+        {
+          "id": "b4bb4666-56ea-4209-a49d-437e7d0316de",
+          "type": "text",
+          "x": 6,
+          "y": 32,
+          "width": 55
+        }
+      ]
+    },
+    {
+      "id": "d892c1d7-e453-471b-9c49-123c1378dd84",
+      "order": 2,
+      "title": "Des forces de l'ordre exigeantes",
+      "text": "La LSPD et le BCSO appliquent un RP policier strict et réaliste : procédures d'interpellation, négociations d'otages, DEFCON et enquêtes. Rejoignez ou affrontez-les.",
+      "imageUrl": "",
+      "elements": [
+        {
+          "id": "47b6da48-a87e-4d41-93e7-361afd63493e",
+          "type": "title",
+          "x": 6,
+          "y": 10,
+          "width": 55
+        },
+        {
+          "id": "2c02bfc6-3fee-4e84-b037-ba68d5b13ec8",
+          "type": "text",
+          "x": 6,
+          "y": 32,
+          "width": 55
+        }
+      ]
+    },
+    {
+      "id": "334a6382-e2e3-42b4-8b53-006bc7582b43",
+      "order": 3,
+      "title": "Organisations & Vie criminelle",
+      "text": "Gangs de rue, cartels, organisations secrètes — la vie illégale est structurée et encadrée. Territoires, trafics, guerres de gangs : chaque acte a des conséquences durables.",
+      "imageUrl": "",
+      "elements": [
+        {
+          "id": "9729094d-f793-44e1-b5aa-d14c09ed72af",
+          "type": "title",
+          "x": 6,
+          "y": 10,
+          "width": 55
+        },
+        {
+          "id": "5f8d4806-e40b-43aa-a9d1-c467a824be17",
+          "type": "text",
+          "x": 6,
+          "y": 32,
+          "width": 55
+        }
+      ]
+    },
+    {
+      "id": "06786325-5d80-43fe-b41f-dc774f4f5fba",
+      "order": 4,
+      "title": "Rejoignez la communauté",
+      "text": "Un staff réactif et des événements hebdomadaires. Candidatez sur notre Discord et faites partie de l'aventure ACE BLUE.",
+      "imageUrl": "",
+      "elements": [
+        {
+          "id": "7db8ab9a-c838-4029-8a18-6a97237a34c5",
+          "type": "title",
+          "x": 6,
+          "y": 10,
+          "width": 55
+        },
+        {
+          "id": "dba98398-c1ae-405b-9e1f-e76053605db3",
+          "type": "text",
+          "x": 6,
+          "y": 32,
+          "width": 55
+        }
+      ]
+    }
+  ],
+  "teamMembers": [
+    {
+      "id": "6bae4841-13ee-4fb6-a7b4-ece9a9c08c5e",
+      "order": 0,
+      "name": "Fondateur",
+      "role": "FONDATEUR",
+      "avatarUrl": "",
+      "bio": "Créateur et développeur principal du serveur ACE BLUE.",
+      "discordUrl": "https://discord.gg/fdmYUEfvCp",
+      "socialUrl": ""
+    },
+    {
+      "id": "bdbe23f9-409c-4c5e-82df-1b01b3faec9a",
+      "order": 1,
+      "name": "Responsable Staff",
+      "role": "CO-FONDATEUR / STAFF",
+      "avatarUrl": "",
+      "bio": "Gère l'équipe de modération et coordonne les sanctions.",
+      "discordUrl": "https://discord.gg/fdmYUEfvCp",
+      "socialUrl": ""
+    },
+    {
+      "id": "d26da99c-e453-479a-91ff-ea8a01f12514",
+      "order": 2,
+      "name": "Responsable RP",
+      "role": "GÉRANT RP",
+      "avatarUrl": "",
+      "bio": "Supervise la cohérence et la qualité du roleplay sur le serveur.",
+      "discordUrl": "https://discord.gg/fdmYUEfvCp",
+      "socialUrl": ""
+    },
+    {
+      "id": "eee28ba7-0c57-4272-a76f-a7ae3d2ce8f3",
+      "order": 3,
+      "name": "Chef de la Police",
+      "role": "GÉRANT LÉGAL",
+      "avatarUrl": "",
+      "bio": "Dirige la LSPD/BCSO côté RP. Il définit les procédures internes.",
+      "discordUrl": "https://discord.gg/fdmYUEfvCp",
+      "socialUrl": ""
+    },
+    {
+      "id": "83fee42a-e875-4303-b801-8ef7cc6ac585",
+      "order": 4,
+      "name": "Chef des Organisations",
+      "role": "GÉRANT ILLÉGAL",
+      "avatarUrl": "",
+      "bio": "Supervise les organisations criminelles du serveur.",
+      "discordUrl": "https://discord.gg/fdmYUEfvCp",
+      "socialUrl": ""
+    },
+    {
+      "id": "74442674-60ca-4194-ab5f-278764ea0893",
+      "order": 5,
+      "name": "Modérateur Senior",
+      "role": "MODÉRATEUR",
+      "avatarUrl": "",
+      "bio": "Gère les tickets et les signalements en jeu.",
+      "discordUrl": "https://discord.gg/fdmYUEfvCp",
+      "socialUrl": ""
+    }
+  ],
+  "analytics": {
+    "events": [
+      {
+        "id": "1fcb9aaf-c066-47e3-be48-99678a0cd6d6",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-06-25T15:50:09.818Z"
+      },
+      {
+        "id": "5d567033-1b09-48c7-809a-a561be22e45e",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-06-25T15:50:09.820Z"
+      },
+      {
+        "id": "48f43c13-ee6d-47c1-8f19-5a34fac0f7e4",
+        "type": "tab_duration",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "durationMs": 14,
+        "timestamp": "2026-06-25T15:50:09.831Z"
+      },
+      {
+        "id": "fbb35f14-b2f1-4210-bdb3-2ca971c541de",
+        "type": "tab_click",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "timestamp": "2026-06-25T15:50:09.833Z"
+      },
+      {
+        "id": "e82cbe6e-46ce-4cfc-a70f-1fe7758ee010",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-06-25T16:02:23.943Z"
+      },
+      {
+        "id": "0084b2c0-39c4-44ae-8fe4-210cded93b2e",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-06-25T16:02:23.947Z"
+      },
+      {
+        "id": "4ab3c6cb-165b-45b6-8099-4374c80a1c17",
+        "type": "tab_duration",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "durationMs": 27,
+        "timestamp": "2026-06-25T16:02:23.969Z"
+      },
+      {
+        "id": "b6b4075f-2f72-4693-87b3-fdc377d019fd",
+        "type": "tab_click",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "timestamp": "2026-06-25T16:02:23.972Z"
+      },
+      {
+        "id": "7038a12e-2dbf-4cb4-a30e-c06388fad75c",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-06-25T16:32:29.675Z"
+      },
+      {
+        "id": "91e5d0d1-28b7-4639-8d2f-ea9191fc5a6b",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-06-25T16:32:29.677Z"
+      },
+      {
+        "id": "6c5f0fd7-8b97-4da2-9d7e-99743f275832",
+        "type": "tab_duration",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "durationMs": 47,
+        "timestamp": "2026-06-25T16:32:29.721Z"
+      },
+      {
+        "id": "1c064e5f-9861-419d-87e0-efb1891cf042",
+        "type": "tab_click",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "timestamp": "2026-06-25T16:32:29.724Z"
+      },
+      {
+        "id": "73efe4ed-b2af-418d-a6e4-7b5b41ae1b31",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-06-25T22:26:01.396Z"
+      },
+      {
+        "id": "eea27632-b4b4-4b75-838f-60546756b270",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-06-25T22:26:01.400Z"
+      },
+      {
+        "id": "17c6415d-7e17-4378-8d0d-73d503b3e4c6",
+        "type": "tab_duration",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "durationMs": 103,
+        "timestamp": "2026-06-25T22:26:01.482Z"
+      },
+      {
+        "id": "9253aaf3-de83-43d7-8393-7106e04da7ab",
+        "type": "tab_click",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "timestamp": "2026-06-25T22:26:01.486Z"
+      },
+      {
+        "id": "1dc28637-ffd5-41bb-86aa-19a675a301a2",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-07-03T22:29:40.275Z"
+      },
+      {
+        "id": "3899dda5-b26a-42fd-a069-a1459352e4b9",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-07-03T22:29:40.289Z"
+      },
+      {
+        "id": "bf11c5b5-0d60-4978-9152-8cf9ddd9dc2a",
+        "type": "tab_duration",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "durationMs": 381,
+        "timestamp": "2026-07-03T22:29:40.473Z"
+      },
+      {
+        "id": "83a515d8-3bd2-4fcd-9c17-da29aba28446",
+        "type": "tab_click",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "timestamp": "2026-07-03T22:29:40.476Z"
+      },
+      {
+        "id": "00c294d3-6c59-4cfa-b895-56f7595a0d41",
+        "type": "tab_duration",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "durationMs": 148547,
+        "timestamp": "2026-07-03T22:32:09.026Z"
+      },
+      {
+        "id": "0fcf53c6-ffde-4f16-9943-0ace35a5febc",
+        "type": "tab_duration",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "durationMs": 148548,
+        "timestamp": "2026-07-03T22:32:09.029Z"
+      },
+      {
+        "id": "8f3919c6-d62a-4a99-bb14-488df6cfe7c2",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-07-03T23:24:22.801Z"
+      },
+      {
+        "id": "229db8f6-7618-4a55-95db-e952ee1030fd",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-07-03T23:24:22.806Z"
+      },
+      {
+        "id": "75bcd389-a6e2-48f5-ab57-071b46350956",
+        "type": "tab_duration",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "durationMs": 42,
+        "timestamp": "2026-07-03T23:24:22.842Z"
+      },
+      {
+        "id": "09c8cbda-2510-48d6-8f8a-409c7cd9dcdf",
+        "type": "tab_click",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "timestamp": "2026-07-03T23:24:22.845Z"
+      },
+      {
+        "id": "ae786eff-b59e-4af6-8992-6e8b44ec9765",
+        "type": "tab_duration",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "durationMs": 80446,
+        "timestamp": "2026-07-03T23:25:43.290Z"
+      },
+      {
+        "id": "632a5c49-7cf4-4a07-a79b-485074de8948",
+        "type": "tab_click",
+        "tabKey": "reglement:ems",
+        "tabLabel": "Règlement — EMS",
+        "timestamp": "2026-07-03T23:25:43.293Z"
+      },
+      {
+        "id": "8f350eda-1312-4e88-a861-6654eac5a1c7",
+        "type": "tab_duration",
+        "tabKey": "reglement:ems",
+        "tabLabel": "Règlement — EMS",
+        "durationMs": 959,
+        "timestamp": "2026-07-03T23:25:44.247Z"
+      },
+      {
+        "id": "455659d5-cd01-40c8-af87-5a8420e0e790",
+        "type": "tab_click",
+        "tabKey": "reglement:gouvernement",
+        "tabLabel": "Règlement — Gouvernement",
+        "timestamp": "2026-07-03T23:25:44.250Z"
+      },
+      {
+        "id": "16a095f0-fd94-4790-bb58-d3042f5d42e6",
+        "type": "tab_duration",
+        "tabKey": "reglement:gouvernement",
+        "tabLabel": "Règlement — Gouvernement",
+        "durationMs": 2268,
+        "timestamp": "2026-07-03T23:25:46.515Z"
+      },
+      {
+        "id": "7a3d4e65-d0c4-4e1d-a56f-99cfb38ac4bc",
+        "type": "tab_click",
+        "tabKey": "reglement:police",
+        "tabLabel": "Règlement — Police",
+        "timestamp": "2026-07-03T23:25:46.518Z"
+      },
+      {
+        "id": "10103c83-6694-4825-a0f6-2ab0baaafcae",
+        "type": "tab_duration",
+        "tabKey": "reglement:police",
+        "tabLabel": "Règlement — Police",
+        "durationMs": 795799,
+        "timestamp": "2026-07-03T23:39:02.323Z"
+      },
+      {
+        "id": "e8404448-1468-485f-8910-0bf336dc008b",
+        "type": "tab_duration",
+        "tabKey": "reglement:police",
+        "tabLabel": "Règlement — Police",
+        "durationMs": 795799,
+        "timestamp": "2026-07-03T23:39:02.327Z"
+      },
+      {
+        "id": "a6c6a5a5-3ad0-47b5-beb8-8e3ba54a009c",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-07-03T23:39:49.710Z"
+      },
+      {
+        "id": "94901f89-3d22-44e7-9a3c-0aeaf6b930cb",
+        "type": "tab_duration",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "durationMs": 43,
+        "timestamp": "2026-07-03T23:39:50.163Z"
+      },
+      {
+        "id": "a4fab603-580f-4d70-b689-45c403f515ed",
+        "type": "tab_click",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "timestamp": "2026-07-03T23:39:50.166Z"
+      },
+      {
+        "id": "64b9ab49-13dc-4548-a831-87c9a3b33870",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-07-03T23:39:50.169Z"
+      },
+      {
+        "id": "b47e7fcd-3310-4a94-bc56-09ccee4f73a3",
+        "type": "tab_duration",
+        "tabKey": "reglement:police",
+        "tabLabel": "Règlement — Police",
+        "durationMs": 843953,
+        "timestamp": "2026-07-03T23:39:50.471Z"
+      },
+      {
+        "id": "fe94a8f3-3dfc-4777-9f4e-f42e536cf959",
+        "type": "tab_duration",
+        "tabKey": "reglement:police",
+        "tabLabel": "Règlement — Police",
+        "durationMs": 843954,
+        "timestamp": "2026-07-03T23:39:50.474Z"
+      },
+      {
+        "id": "27d3380e-24cf-47f8-83ea-ae11ad55f9d1",
+        "type": "tab_duration",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "durationMs": 716,
+        "timestamp": "2026-07-03T23:39:50.477Z"
+      },
+      {
+        "id": "97be6a7a-d77a-4025-833d-d3fb793a2869",
+        "type": "tab_duration",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "durationMs": 716,
+        "timestamp": "2026-07-03T23:39:50.480Z"
+      },
+      {
+        "id": "73ab824b-2311-4266-a0c2-3f574099e943",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-07-03T23:40:30.122Z"
+      },
+      {
+        "id": "10a59460-d2fb-431a-9dd3-6d96cb0af47d",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-07-03T23:40:30.128Z"
+      },
+      {
+        "id": "1b0f7e06-aa0e-478a-b97a-557cd560fa06",
+        "type": "tab_duration",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "durationMs": 51,
+        "timestamp": "2026-07-03T23:40:30.173Z"
+      },
+      {
+        "id": "a31dfea2-39c0-4fc7-a4ab-7e7d11e65662",
+        "type": "tab_click",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "timestamp": "2026-07-03T23:40:30.176Z"
+      },
+      {
+        "id": "08afd529-fdcd-481d-88a5-de9278410125",
+        "type": "tab_duration",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "durationMs": 63438,
+        "timestamp": "2026-07-03T23:40:53.198Z"
+      },
+      {
+        "id": "2355719a-7fd9-4d0d-9d98-16dc8f7c70da",
+        "type": "tab_duration",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "durationMs": 23021,
+        "timestamp": "2026-07-03T23:40:53.202Z"
+      },
+      {
+        "id": "4e3eeab8-5b43-4b3e-90e4-15e0b90a2863",
+        "type": "tab_duration",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "durationMs": 63438,
+        "timestamp": "2026-07-03T23:40:53.204Z"
+      },
+      {
+        "id": "ca1bb5ec-8458-43a2-a51e-355e14af8963",
+        "type": "tab_duration",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "durationMs": 23021,
+        "timestamp": "2026-07-03T23:40:53.207Z"
+      },
+      {
+        "id": "b44a1c2c-2763-4e48-b335-91047433d988",
+        "type": "tab_duration",
+        "tabKey": "reglement:police",
+        "tabLabel": "Règlement — Police",
+        "durationMs": 906675,
+        "timestamp": "2026-07-03T23:40:53.210Z"
+      },
+      {
+        "id": "5dba4d4d-f428-4312-803e-844bfe43761c",
+        "type": "tab_duration",
+        "tabKey": "reglement:police",
+        "tabLabel": "Règlement — Police",
+        "durationMs": 906676,
+        "timestamp": "2026-07-03T23:40:53.212Z"
+      },
+      {
+        "id": "ca492d69-fbab-4a77-94c8-85a54d1ce7ad",
+        "type": "tab_duration",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "durationMs": 28252,
+        "timestamp": "2026-07-03T23:40:58.426Z"
+      },
+      {
+        "id": "dc218161-d580-4025-986c-33ee1e8fc79c",
+        "type": "tab_click",
+        "tabKey": "reglement:police",
+        "tabLabel": "Règlement — Police",
+        "timestamp": "2026-07-03T23:40:58.429Z"
+      },
+      {
+        "id": "28f26a46-6a02-40d6-8770-0711cb6ebeaf",
+        "type": "tab_duration",
+        "tabKey": "reglement:police",
+        "tabLabel": "Règlement — Police",
+        "durationMs": 2912,
+        "timestamp": "2026-07-03T23:41:01.337Z"
+      },
+      {
+        "id": "be2a10a9-fa5f-4195-94c3-3fa4b852aa10",
+        "type": "tab_click",
+        "tabKey": "reglement:gouvernement",
+        "tabLabel": "Règlement — Gouvernement",
+        "timestamp": "2026-07-03T23:41:01.339Z"
+      },
+      {
+        "id": "43fc7769-a48e-4d55-84cb-841fd7081bc2",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-07-05T22:12:10.862Z"
+      },
+      {
+        "id": "0afbf4b9-bc83-4f8a-90ec-0b3765c74886",
+        "type": "tab_click",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "timestamp": "2026-07-05T22:12:10.873Z"
+      },
+      {
+        "id": "378077ef-9844-48fd-b276-8f4295373989",
+        "type": "tab_duration",
+        "tabKey": "reglement",
+        "tabLabel": "RÈGLEMENT",
+        "durationMs": 380,
+        "timestamp": "2026-07-05T22:12:11.080Z"
+      },
+      {
+        "id": "c77f80dc-8a20-4140-8637-2f750ea7c420",
+        "type": "tab_click",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "timestamp": "2026-07-05T22:12:11.099Z"
+      },
+      {
+        "id": "b98c3e41-3a74-4d11-92be-9ba8e4cd8ca1",
+        "type": "tab_duration",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "durationMs": 4948,
+        "timestamp": "2026-07-05T22:12:16.028Z"
+      },
+      {
+        "id": "51dbc3ce-f1ad-4641-bc83-408594c7ea9c",
+        "type": "tab_click",
+        "tabKey": "reglement:police",
+        "tabLabel": "Règlement — Police",
+        "timestamp": "2026-07-05T22:12:16.031Z"
+      },
+      {
+        "id": "77905fdf-b128-4c29-9393-bbe75f90dc4e",
+        "type": "tab_duration",
+        "tabKey": "reglement:police",
+        "tabLabel": "Règlement — Police",
+        "durationMs": 302,
+        "timestamp": "2026-07-05T22:12:16.328Z"
+      },
+      {
+        "id": "10425344-1d6a-4ce4-9404-8ea98d5d193a",
+        "type": "tab_click",
+        "tabKey": "reglement:gouvernement",
+        "tabLabel": "Règlement — Gouvernement",
+        "timestamp": "2026-07-05T22:12:16.331Z"
+      },
+      {
+        "id": "34df2748-19b9-4f58-906e-c3c6f152e338",
+        "type": "tab_duration",
+        "tabKey": "reglement:gouvernement",
+        "tabLabel": "Règlement — Gouvernement",
+        "durationMs": 279,
+        "timestamp": "2026-07-05T22:12:16.607Z"
+      },
+      {
+        "id": "a0ef477c-3fb9-4f10-92ce-c3c75509a780",
+        "type": "tab_click",
+        "tabKey": "reglement:ems",
+        "tabLabel": "Règlement — EMS",
+        "timestamp": "2026-07-05T22:12:16.611Z"
+      },
+      {
+        "id": "22415ed3-2c34-430e-95d1-8ceafab4e6c5",
+        "type": "tab_duration",
+        "tabKey": "reglement:ems",
+        "tabLabel": "Règlement — EMS",
+        "durationMs": 5225,
+        "timestamp": "2026-07-05T22:12:21.834Z"
+      },
+      {
+        "id": "94255841-fdc5-4e17-a4e8-6397f15c70cd",
+        "type": "tab_click",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "timestamp": "2026-07-05T22:12:21.837Z"
+      },
+      {
+        "id": "603bbc8d-9101-4c98-bff5-d51b972e2e8c",
+        "type": "tab_duration",
+        "tabKey": "reglement:lexique-rp",
+        "tabLabel": "Règlement — Lexique Rp",
+        "durationMs": 5771,
+        "timestamp": "2026-07-05T22:12:27.620Z"
+      },
+      {
+        "id": "e2620516-53f4-4932-bed9-6ffc9106c7ee",
+        "type": "tab_click",
+        "tabKey": "reglement:police",
+        "tabLabel": "Règlement — Police",
+        "timestamp": "2026-07-05T22:12:27.631Z"
+      },
+      {
+        "id": "db8e7372-3336-4922-9672-c61821bb0457",
+        "type": "tab_duration",
+        "tabKey": "reglement:police",
+        "tabLabel": "Règlement — Police",
+        "durationMs": 3845,
+        "timestamp": "2026-07-05T22:12:31.449Z"
+      },
+      {
+        "id": "f97d1333-f973-4111-b2d1-0aa566c88cf5",
+        "type": "tab_click",
+        "tabKey": "reglement:gouvernement",
+        "tabLabel": "Règlement — Gouvernement",
+        "timestamp": "2026-07-05T22:12:31.452Z"
+      },
+      {
+        "id": "bc36de8d-00ce-4eb7-a274-28a1ab802ce3",
+        "type": "tab_duration",
+        "tabKey": "reglement:gouvernement",
+        "tabLabel": "Règlement — Gouvernement",
+        "durationMs": 21211,
+        "timestamp": "2026-07-05T22:12:52.662Z"
+      },
+      {
+        "id": "c05531cc-00df-47de-9e6f-ea34d7968f82",
+        "type": "tab_duration",
+        "tabKey": "reglement:gouvernement",
+        "tabLabel": "Règlement — Gouvernement",
+        "durationMs": 21212,
+        "timestamp": "2026-07-05T22:12:52.665Z"
+      },
+      {
+        "id": "4cf117d0-bcd0-432d-9801-5e64d85d7656",
+        "type": "tab_duration",
+        "tabKey": "reglement:gouvernement",
+        "tabLabel": "Règlement — Gouvernement",
+        "durationMs": 26278,
+        "timestamp": "2026-07-05T22:12:57.730Z"
+      },
+      {
+        "id": "a5358e49-7308-4e99-a32a-f97de405c1f3",
+        "type": "tab_duration",
+        "tabKey": "reglement:gouvernement",
+        "tabLabel": "Règlement — Gouvernement",
+        "durationMs": 26279,
+        "timestamp": "2026-07-05T22:12:57.733Z"
+      }
+    ]
+  },
+  "staffIds": [
+    {
+      "id": "8f2aefdb-404a-47b8-9ea8-6f87718bdcb5",
+      "value": "ACEBLUESTAFF2026",
+      "label": "Identifiant général staff — à distribuer à chaque membre",
+      "createdAt": "2026-07-11T22:24:08.294615Z"
+    }
+  ],
+  "staffRules": [
+    {
+      "id": "8cce3268-3123-49a6-9dbe-59d8c63b70a8",
+      "order": 0,
+      "title": "Article S1 — Confidentialité",
+      "content": "Toutes les décisions internes, sanctions non annoncées publiquement, identités des joueurs sous surveillance et discussions du staff sont strictement confidentielles. Tout partage hors staff est sanctionné d'un renvoi immédiat."
+    },
+    {
+      "id": "9f0b23b1-37d3-4de1-91b0-522209705ff5",
+      "order": 1,
+      "title": "Article S2 — Impartialité obligatoire",
+      "content": "Un membre du staff ne peut pas gérer un ticket, une sanction ou un litige impliquant un ami proche, un membre de son organisation RP ou un ennemi personnel. Il doit signaler le conflit d'intérêt et passer la main."
+    },
+    {
+      "id": "69ed9c78-024f-485c-b64d-aed17c588431",
+      "order": 2,
+      "title": "Article S3 — Usage des outils admin",
+      "content": "Les outils d'administration (téléportation, spawn d'objets, invisibilité, logs) ne peuvent être utilisés qu'en contexte de modération active. Tout usage personnel ou pour avantager un joueur est interdit et entraîne un renvoi."
+    },
+    {
+      "id": "78f159cd-c8c4-41a7-81e0-fa779800b3e9",
+      "order": 3,
+      "title": "Article S4 — Temps de réponse aux tickets",
+      "content": "Chaque ticket doit recevoir une première réponse dans les 24 heures. Si un staff ne peut pas traiter un ticket dans ce délai, il doit le signaler dans le canal interne pour qu'un autre membre prenne le relai."
+    },
+    {
+      "id": "37f73dc5-b6cf-418e-b41e-8c0a14bbeddc",
+      "order": 4,
+      "title": "Article S5 — Langage et comportement",
+      "content": "Le staff représente ACE BLUE en permanence. Tout comportement irrespectueux, toxique ou non professionnel est incompatible avec la fonction et peut entraîner un renvoi."
+    },
+    {
+      "id": "21c54358-dad9-4db4-83a2-78147d4b7a46",
+      "order": 5,
+      "title": "Article S6 — Sanctions proportionnées",
+      "content": "Les sanctions doivent respecter le barème officiel du staff. Aucune sanction ne peut être aggravée ou allégée par caprice personnel."
+    },
+    {
+      "id": "5b35445a-4a7d-40f8-8a32-fd07cb9ac053",
+      "order": 6,
+      "title": "Article S7 — Droit de recours",
+      "content": "Tout joueur sanctionné a le droit de contester via un ticket. Le staff chargé de l'examen doit être différent de celui qui a prononcé la sanction initiale."
+    },
+    {
+      "id": "ec775183-8e5d-4f11-b263-d87644661741",
+      "order": 7,
+      "title": "Article S8 — Présence et disponibilité",
+      "content": "Un staff inactif sans justification pendant plus de 14 jours est automatiquement retiré de l'équipe. Toute absence prévisible doit être annoncée dans le canal interne."
+    },
+    {
+      "id": "71ac2094-4589-477a-a095-49fb4a368e4d",
+      "order": 8,
+      "title": "Article S9 — Hiérarchie interne",
+      "content": "La chaîne de commandement est : Fondateur → Co-fondateur → Gérant → Modérateur Senior → Modérateur. Les décisions des échelons supérieurs sont finales."
+    },
+    {
+      "id": "fd1afdcc-4abd-4a01-baf5-10fc18c4a551",
+      "order": 9,
+      "title": "Article S10 — Rôle RP du staff",
+      "content": "Un membre du staff peut jouer un personnage RP normal sur le serveur, mais ne doit jamais utiliser sa position de modérateur pour avantager son personnage ou intimider d'autres joueurs."
+    }
+  ],
+  "proposals": [],
+  "discordSessions": []
+}

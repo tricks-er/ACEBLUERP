@@ -1,0 +1,25 @@
+{
+  "name": "aceblue-backend",
+  "version": "1.0.0",
+  "description": "Backend API pour le site de reglement ACE BLUE Roleplay",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "init-admin": "node src/scripts/initAdmin.js",
+    "build": "npm install --prefix ../frontend && npm run build --prefix ../frontend"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "uuid": "^9.0.1"
+  },
+  "license": "ISC"
+}

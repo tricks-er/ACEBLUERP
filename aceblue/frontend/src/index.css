@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ink text-white font-body antialiased;
+  background-color: #04060b;
+}
+
+::selection {
+  background: rgba(47, 95, 255, 0.35);
+}
+
+/* Scrollbar discrète, cohérente avec le thème sombre */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #04060b;
+}
+::-webkit-scrollbar-thumb {
+  background: #1a2333;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #283449;
+}
+
+/* Focus visible clavier, cohérent partout */
+:focus-visible {
+  outline: 2px solid #5c84ff;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .tracking-widest-xl {
+    letter-spacing: 0.22em;
+  }
+}
+
+/* Respect des préférences de réduction de mouvement */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
